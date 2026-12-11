@@ -2,6 +2,16 @@
 Changelog for package python_qt_binding
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+2.7.0 (2026-12-11)
+------------------
+* Remove deprecated SIP_CONFIGURE argument from build_sip_binding() (`#168 <https://github.com/ros-visualization/python_qt_binding/issues/168>`_)
+  `SIP_CONFIGURE` has been deprecated and ignored since
+  https://github.com/ros-visualization/python_qt_binding/pull/157
+  (Lyrical).
+* Remove unused setup.py, Makefile and MANIFEST.in (`#167 <https://github.com/ros-visualization/python_qt_binding/issues/167>`_)
+* Added missing dependencies (`#166 <https://github.com/ros-visualization/python_qt_binding/issues/166>`_)
+* Contributors: Alejandro Hernández Cordero, Christophe Bedard
+
 2.6.3 (2026-10-22)
 ------------------
 * Fix: Standardize Default Qt Binding Order to Prioritize PyQt (`#156 <https://github.com/ros-visualization/python_qt_binding/issues/156>`_)
